@@ -6,6 +6,17 @@
     scroll-behavior: smooth;
 }
 
+.bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+    filter:brightness(0.5);
+}
+
 .logo {
     color: #FF416C; 
 }
@@ -20,7 +31,7 @@ body {
 }
 
 body {
-    background-color: var(--bg-color);
+    background-color: rgba(255,255,255,0.3);
     color: var(--text-color);
     overflow-x: hidden;
 }
@@ -32,7 +43,7 @@ body {
 }
 
 header {
-    background: white;
+    background-color: rgba(255, 255, 255, 0.704);
     padding: 10px 0;
     position: sticky;
     top: 0;
@@ -60,7 +71,7 @@ header {
 .btn1{
     width: 100px;
     height: 40px;
-    background-color: white;
+    background-color: rgba(255,255,255,0.3);
     border-radius: 30px;
     border: 2px solid black;
     text-decoration: none;
@@ -75,7 +86,7 @@ header {
 .btn2{
     width: 140px;
     height: 40px;
-    background-color: white;
+    background-color: rgba(255,255,255,0.3);
     border-radius: 30px;
     border: 2px solid black;
     text-decoration: none;
@@ -205,6 +216,7 @@ nav .nav-scroll {
 h2{
     margin-top: 130px;
     font-size: 30px;
+    color: red;
 }
 
 .cards {
@@ -326,7 +338,7 @@ footer hr {
 
 
 .card-3d {
-    background-color: transparent;
+    background-color: rgba(255,255,255,0.3);
     height: 400px;
     perspective: 1000px; 
 }
@@ -393,3 +405,78 @@ footer hr {
     font-size: 14px;
     line-height: 1.6;
 }
+
+
+
+.conte{
+    width: 90%;
+    max-width: 1400px;
+    min-height: 100vh;
+    margin: auto;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    padding: 70px 40px;
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 30px;
+}
+
+.card1,
+.card2,
+.card3{
+    width: 370px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 30px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.4s;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 40px red;
+}
+
+.card1 img,
+.card2 img,
+.card3 img{
+    width: 220px; 
+    height: 220px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    transition: 0.4s;
+}
+
+.card1:hover img,
+.card2:hover img,
+.card3:hover img{
+    transform: scale(1.08) rotate(3deg);
+}
+
+.card1 h1,
+.card2 h1,
+.card3 h1{
+    color: black;
+    font-size: 28px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.card1 p,
+.card2 p,
+.card3 p{
+    color: #535455;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
